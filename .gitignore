@@ -4,10 +4,17 @@
 hello
 employee
 logwriter
+bidirectional
+consumer
+producer
+simple_pipe
 
 #log files
 *.log
 
 #editor backups
-*~
+#*~
 *.swp
+
+*.txt
+
